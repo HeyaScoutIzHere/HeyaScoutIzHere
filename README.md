@@ -6,6 +6,8 @@
 
 <img src="https://64.media.tumblr.com/f39ac42816bf5af8cbb077acf4b5db98/79bf1b77b707a0cc-ae/s2048x3072/7c7adab690f676c4fe318ebe697728cf3518a37a.pnj" width="600">
 
+
+
 ${{\color{#d66262}\texttt{Hi, I’m Fish !!}}}$<br> <img align="center" src="https://64.media.tumblr.com/a4d84380d95fe2282329fbb03e7b250b/a6cb15267e245e7b-35/s75x75_c1/2bccf09c8beaa14ce33f421d5e19a16fa8a060a9.gifv" height="30px" alt="hachi"/> ${{\color{#d66262}\texttt{or you can just call me Scout!}}}$<br>
   <h3 align="left"><img align="left" src="https://64.media.tumblr.com/d22cddce980688a433424d7e99d2da48/bad262acfcf58254-a7/s400x600/4f782fbf68354b9dca46031f8ca4aa1b2c02d3c1.gifv" height="400px" alt="mreow"/> <p align="center">
 ${{\color{#e59292}\texttt{ ࣪  ֶָ֢ ⊹ ࣪  ໒꒱}}}$
@@ -29,9 +31,7 @@ ${{\color{#e86a75}\texttt{especially those under 15. Sorry about that!}}}$
 ${{\color{#a53838}\texttt{︵‿︵‿︵‿︵‿୨♡୧‿︵‿︵‿︵‿︵}}}$<br>
 
 
-<table width="450" border="1" cellpadding="10" cellspacing="0" align="center">
-<tr>
-<td>
+
   
 <details>
 <summary style="font-weight:600; color:#4db6ac; cursor:pointer;">⠀ ✦    ‧₊˚ ⋅⠀ㅤ</summary>
