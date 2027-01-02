@@ -30,9 +30,14 @@ ${{\color{#e86a75}\texttt{especially those under 15. Sorry about that!}}}$
 <p align="center">
 ${{\color{#a53838}\texttt{︵‿︵‿︵‿︵‿୨♡୧‿︵‿︵‿︵‿︵}}}$<br>
 
+<p align="center">
+
+<img src="https://64.media.tumblr.com/3803e2367892af92a41b50d7a0a7a30e/dd079c2ddebbcc84-ac/s1280x1920/3651cc71c408cb3ef08716405bc4f93e64e3eafb.pnj" width="100">
+
+<p align="center">
+${{\color{#ed9595}\texttt{0:00 ─〇───── 1:00}}}$<br>
 
 
-  
 <details>
 <summary style="font-weight:600; color:#4db6ac; cursor:pointer;">⠀ ✦    ‧₊˚ ⋅⠀ㅤ</summary>
 
