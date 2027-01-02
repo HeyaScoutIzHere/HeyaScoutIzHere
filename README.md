@@ -9,7 +9,7 @@
 
 
 ${{\color{#d66262}\texttt{Hi, I’m Fish !!}}}$<br> <img align="center" src="https://64.media.tumblr.com/a4d84380d95fe2282329fbb03e7b250b/a6cb15267e245e7b-35/s75x75_c1/2bccf09c8beaa14ce33f421d5e19a16fa8a060a9.gifv" height="30px" alt="hachi"/> ${{\color{#d66262}\texttt{or you can just call me Scout!}}}$<br>
-  <h3 align="left"><img align="left" src="https://64.media.tumblr.com/d22cddce980688a433424d7e99d2da48/bad262acfcf58254-a7/s400x600/4f782fbf68354b9dca46031f8ca4aa1b2c02d3c1.gifv" height="400px" alt="mreow"/> <p align="center">
+  <h3 align="left"><img align="left" src="https://64.media.tumblr.com/860b728735e6becf778acd2f942916f6/44671a282a91f446-b4/s400x600/3c9df33bc8618173c7e8b191effeb7a5405800b8.pnj" height="300px" alt="mreow"/> <p align="center">
 ${{\color{#e59292}\texttt{ ࣪  ֶָ֢ ⊹ ࣪  ໒꒱}}}$
 </p>
 <p align="center">
