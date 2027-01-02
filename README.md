@@ -11,3 +11,11 @@ ${{\color{#e59292}\texttt{ ࣪  ֶָ֢ ⊹ ࣪  ໒꒱}}}$
 </p>
 <p align="center">
 <img src="https://64.media.tumblr.com/ecad2e408b26614e633bb4dcb5829776/fc9e95243e245b9f-d5/s400x600/c4f29d8a40cb443144ce0060fb544890ef81b037.gifv" width="200" align="middle">
+
+<p align="center">
+${{\color{#e86a75}\texttt{I’m 19 years old
+${{\color{#e86a75}\texttt{and I’m not very comfortable interacting}}}$
+<p align="center">
+${{\color{#e86a75}\texttt{with people younger than me}}}$
+${{\color{#e86a75}\texttt{especially those}}}$
+${{\color{#e86a75}\texttt{⠀　⠀　⠀　under 15. Sorry about that!}}}$
