@@ -6,6 +6,7 @@
 
 <img src="https://64.media.tumblr.com/f39ac42816bf5af8cbb077acf4b5db98/79bf1b77b707a0cc-ae/s2048x3072/7c7adab690f676c4fe318ebe697728cf3518a37a.pnj" width="600">
 
+<img src="https://64.media.tumblr.com/3bcd39a3a3ab477a73053d442fd723b8/26ce4c1f63a20a1b-ec/s500x750/deac5b12f3840ee7113155d27a2ec5a020fa1cba.pnj" width="80" align="middle">
 
 
 ${{\color{#d66262}\texttt{Hi, I’m Fish !!}}}$<br> <img align="center" src="https://64.media.tumblr.com/a4d84380d95fe2282329fbb03e7b250b/a6cb15267e245e7b-35/s75x75_c1/2bccf09c8beaa14ce33f421d5e19a16fa8a060a9.gifv" height="30px" alt="hachi"/> ${{\color{#d66262}\texttt{or you can just call me Scout!}}}$<br>
