@@ -64,7 +64,7 @@ ${{\color{#c65d5d}\texttt{I apologize in advance if I ever say too much or end u
 <p align="center">
 ${{\color{#a84343}\texttt{I’m also a big fan of the SpeedingBullets and GentleSurgery ship!!!!}}}$
 <p align="center">
-${{\color{#ce3737}\texttt{Please don’t steal or take screenshots of my Pony Town skins to post elsewhere—}}}$
+${{\color{#ce3737}\texttt{Please don’t steal or take screenshots of my Pony Town skins to post elsewhere.}}}$
 ${{\color{#ce3737}\texttt{I really don’t like that. I’m always open to invitations to play together, chat,}}}$
 ${{\color{#ce3737}\texttt{just hang out quietly, or even have a heart-to-heart! Oh, and by the way, I’m mostly active on the Safe Server}}}$
 ${{\color{#ce3737}\texttt{Vietnamese Safe servers. Feel free to come find me if you’d like!}}}$
